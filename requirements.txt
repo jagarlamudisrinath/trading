@@ -1,0 +1,14 @@
+requests>=2.31.0
+pandas>=2.1.0
+ratelimit>=2.2.1
+backoff>=2.2.1
+matplotlib>=3.7.0
+numpy>=1.24.0
+psycopg2-binary>=2.9.0
+python-dotenv>=1.0.0
+
+# Jupyter Notebook Dependencies
+jupyter>=1.0.0
+notebook>=7.0.0
+ipywidgets>=8.1.0
+ipython>=8.12.0
